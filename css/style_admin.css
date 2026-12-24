@@ -1,0 +1,70 @@
+/* トップタイトル エリア---------------------------------------------- */
+
+.top{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.top h1{
+    font-size: 28px;
+    margin-top: 20px;
+}
+
+.top p{
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.top a{
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* スマホプレビュー エリア------------------------------------------ */
+
+.wrapper{
+    display: flex; 
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.preview{
+    width: 270px;
+    aspect-ratio: 9 / 16;
+    position: relative;
+    border: 8px solid #333; 
+    border-radius: 24px; 
+    overflow: hidden;
+}
+
+.preview-bg{
+    width: 100%; 
+    height: 100%;
+    background-color: #666666;
+    /* background-image: url(../img/bg.png); */
+    background-size: contain;
+}
+
+.preview-img{
+    position: absolute; 
+    top: 0; left: 0; 
+    width: 100%; 
+    height: 100%;
+    object-fit: contain;
+}
+
+.cut-item{
+    border: 1px solid #ccc; padding: 12px;
+}
+
+/* フォーム入力 エリア------------------------------------------- */
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
